@@ -1,0 +1,13 @@
+# Private: never upload these
+.env
+context.md
+data/
+meetings/
+error.log
+
+__pycache__/
+*.pyc
+venv/
+
+# Only for the owner of this repository
+upload.bat
